@@ -54,3 +54,24 @@ export async function proxyJson(rawUrl, timeout = 12000) {
   }
   throw new Error('All proxies failed: ' + errors.join(' | '));
 }
+
+/** Direct fetch for CORS-open APIs; falls back to the proxies if the browser call fails. */
+export async function directJson(url, timeout = 12000) {
+  try {
+    const res = await fetch(url, { signal: AbortSignal.timeout(timeout), cache: 'no-store' });
+    if (res.ok) return await res.json();
+  } catch {
+    /* fall through */
+  }
+  return proxyJson(url, timeout);
+}
+
+export async function directText(url, timeout = 12000) {
+  try {
+    const res = await fetch(url, { signal: AbortSignal.timeout(timeout), cache: 'no-store' });
+    if (res.ok) return await res.text();
+  } catch {
+    /* fall through */
+  }
+  return proxyText(url, timeout);
+}

@@ -1,0 +1,456 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-17T11:11:41+00:00",
+  "title": "Design System: hq",
+  "extensions": {
+    "colorMeta": {
+      "paper": {
+        "role": "neutral",
+        "displayName": "Night Paper",
+        "canonical": "oklch(18.6% 0.004 107)",
+        "tonalRamp": [
+          "#0b0b0a",
+          "#252524",
+          "#424240",
+          "#61615f",
+          "#828280",
+          "#a5a5a3",
+          "#c9c9c7",
+          "#eeeeed"
+        ]
+      },
+      "paper-light": {
+        "role": "neutral",
+        "displayName": "Night Paper (light theme)",
+        "canonical": "#fafaf8",
+        "tonalRamp": [
+          "#0b0b0a",
+          "#252524",
+          "#424240",
+          "#61615f",
+          "#828280",
+          "#a5a5a3",
+          "#c9c9c7",
+          "#eeeeed"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Warm Ink",
+        "canonical": "oklch(92.8% 0.010 94)",
+        "tonalRamp": [
+          "#0c0b09",
+          "#262521",
+          "#43423d",
+          "#63615c",
+          "#84827c",
+          "#a6a5a0",
+          "#cac9c4",
+          "#efeeea"
+        ]
+      },
+      "ink-light": {
+        "role": "neutral",
+        "displayName": "Warm Ink (light theme)",
+        "canonical": "#1c1c1a",
+        "tonalRamp": [
+          "#0c0b09",
+          "#262521",
+          "#43423d",
+          "#63615c",
+          "#84827c",
+          "#a6a5a0",
+          "#cac9c4",
+          "#efeeea"
+        ]
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Quiet Ink",
+        "canonical": "oklch(64.2% 0.010 100)",
+        "tonalRamp": [
+          "#0c0b09",
+          "#262521",
+          "#43423d",
+          "#62615b",
+          "#83837c",
+          "#a6a59f",
+          "#cac9c4",
+          "#efefea"
+        ]
+      },
+      "muted-light": {
+        "role": "neutral",
+        "displayName": "Quiet Ink (light theme)",
+        "canonical": "#74736c",
+        "tonalRamp": [
+          "#0c0b09",
+          "#262521",
+          "#43423d",
+          "#62615b",
+          "#83837c",
+          "#a6a59f",
+          "#cac9c4",
+          "#efefea"
+        ]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Hairline",
+        "canonical": "oklch(26.7% 0.007 107)",
+        "tonalRamp": [
+          "#0b0b09",
+          "#252522",
+          "#42423f",
+          "#61615d",
+          "#83837e",
+          "#a5a5a1",
+          "#c9c9c6",
+          "#efefec"
+        ]
+      },
+      "line-light": {
+        "role": "neutral",
+        "displayName": "Hairline (light theme)",
+        "canonical": "#e7e5de",
+        "tonalRamp": [
+          "#0b0b09",
+          "#252522",
+          "#42423f",
+          "#61615d",
+          "#83837e",
+          "#a5a5a1",
+          "#c9c9c6",
+          "#efefec"
+        ]
+      },
+      "selection": {
+        "role": "neutral",
+        "displayName": "Selection",
+        "canonical": "oklch(34.6% 0.012 107)",
+        "tonalRamp": [
+          "#0b0b08",
+          "#252521",
+          "#42423d",
+          "#62625b",
+          "#83837b",
+          "#a5a59f",
+          "#c9c9c4",
+          "#efefea"
+        ]
+      },
+      "selection-light": {
+        "role": "neutral",
+        "displayName": "Selection (light theme)",
+        "canonical": "#e4e1d6",
+        "tonalRamp": [
+          "#0b0b08",
+          "#252521",
+          "#42423d",
+          "#62625b",
+          "#83837b",
+          "#a5a59f",
+          "#c9c9c4",
+          "#efefea"
+        ]
+      },
+      "green": {
+        "role": "state",
+        "displayName": "Recovered Green",
+        "canonical": "oklch(68.0% 0.119 158)",
+        "tonalRamp": [
+          "#001202",
+          "#003014",
+          "#00512d",
+          "#0f7447",
+          "#3e9668",
+          "#6fb88d",
+          "#9cdab5",
+          "#cafddd"
+        ]
+      },
+      "green-light": {
+        "role": "state",
+        "displayName": "Recovered Green (light theme)",
+        "canonical": "#1e7e46",
+        "tonalRamp": [
+          "#001202",
+          "#003014",
+          "#00512d",
+          "#0f7447",
+          "#3e9668",
+          "#6fb88d",
+          "#9cdab5",
+          "#cafddd"
+        ]
+      },
+      "amber": {
+        "role": "state",
+        "displayName": "Warning Amber",
+        "canonical": "oklch(74.4% 0.116 83)",
+        "tonalRamp": [
+          "#180600",
+          "#371f00",
+          "#5a3c00",
+          "#7f5a00",
+          "#a27b28",
+          "#c2a05d",
+          "#e3c58d",
+          "#ffebbd"
+        ]
+      },
+      "amber-light": {
+        "role": "state",
+        "displayName": "Warning Amber (light theme)",
+        "canonical": "#93640f",
+        "tonalRamp": [
+          "#180600",
+          "#371f00",
+          "#5a3c00",
+          "#7f5a00",
+          "#a27b28",
+          "#c2a05d",
+          "#e3c58d",
+          "#ffebbd"
+        ]
+      },
+      "red": {
+        "role": "state",
+        "displayName": "Critical Red",
+        "canonical": "oklch(66.1% 0.121 30)",
+        "tonalRamp": [
+          "#210000",
+          "#45100a",
+          "#6d2921",
+          "#974539",
+          "#bc6659",
+          "#dc8d81",
+          "#fbb5aa",
+          "#ffded4"
+        ]
+      },
+      "red-light": {
+        "role": "state",
+        "displayName": "Critical Red (light theme)",
+        "canonical": "#b23a32",
+        "tonalRamp": [
+          "#210000",
+          "#45100a",
+          "#6d2921",
+          "#974539",
+          "#bc6659",
+          "#dc8d81",
+          "#fbb5aa",
+          "#ffded4"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "The lede sentence, the page's verdict; one per page. 21px under 480px."
+      },
+      "brand": {
+        "displayName": "Brand",
+        "purpose": "The hq wordmark beside the monogram."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Row titles in changed, still open, moved most, log and reading."
+      },
+      "cell": {
+        "displayName": "Cell",
+        "purpose": "Steady grid label and value."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Lowercase section headings."
+      },
+      "meta": {
+        "displayName": "Meta",
+        "purpose": "Sub-lines, lede meta line, service line, text buttons, footer."
+      },
+      "under": {
+        "displayName": "Under",
+        "purpose": "The small line beneath a value: was, move, ago."
+      },
+      "chip": {
+        "displayName": "Chip",
+        "purpose": "Publisher name in the reading source chip only."
+      }
+    },
+    "shadows": [
+      {
+        "name": "ring-hollow",
+        "value": "inset 0 0 0 1.5px var(--muted)",
+        "purpose": "Stroke for hollow info and pending status dots; not elevation. The system is otherwise shadowless."
+      }
+    ],
+    "motion": [
+      {
+        "name": "tick",
+        "value": "0.9s cubic-bezier(0.16, 1, 0.3, 1); from opacity 0.25 + blur(2px)",
+        "purpose": "The one motion: a reading that changed on refresh settles in. Off under prefers-reduced-motion."
+      },
+      {
+        "name": "press",
+        "value": "opacity 0.6 on :active",
+        "purpose": "Pressed feedback on linked rows."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "phone",
+        "value": "max-width: 480px"
+      },
+      {
+        "name": "touch",
+        "value": "pointer: coarse"
+      },
+      {
+        "name": "column",
+        "value": "620px max-width"
+      }
+    ],
+    "focus": {
+      "value": "1px solid var(--muted); outline-offset 3px; border-radius 2px",
+      "purpose": "All :focus-visible controls."
+    }
+  },
+  "components": [
+    {
+      "name": "Brand Mark",
+      "kind": "custom",
+      "refersTo": "brand-mark",
+      "description": "Monogram square plus lowercase wordmark, top left of every view.",
+      "html": "<div class=\"ds-brand\"><span class=\"ds-mark\">h</span>hq</div>",
+      "css": ":host{--paper:#131311;--ink:#e9e7e0;--muted:#8e8d86;--line:#262622;--green:#4fae7b;--amber:#d0a54e;--red:#d27466;font-family:Inter,-apple-system,BlinkMacSystemFont,sans-serif;font-feature-settings:'tnum';font-size:14px;line-height:1.5;color:var(--ink);background:var(--paper);-webkit-font-smoothing:antialiased} .ds-brand{display:flex;align-items:center;gap:8px;font-weight:500;font-size:15px;letter-spacing:-0.01em;color:var(--ink)} .ds-mark{display:inline-grid;place-items:center;width:15px;height:15px;border-radius:4px;background:var(--ink);color:var(--paper);font-size:10px;font-weight:500;line-height:1}"
+    },
+    {
+      "name": "Lede",
+      "kind": "custom",
+      "refersTo": "lede",
+      "description": "The verdict sentence with a quiet time anchor and meta line.",
+      "html": "<div class=\"ds-verdict\"><p class=\"ds-lede\"><span class=\"ds-q\">since 08:12 </span>the 10Y yield broke its band; two quakes appeared.</p><p class=\"ds-meta\"><span>last look 4h ago · 1 alert open · 11 of 12 sources</span><button class=\"ds-link\" type=\"button\">mark as seen</button></p></div>",
+      "css": ":host{--paper:#131311;--ink:#e9e7e0;--muted:#8e8d86;--line:#262622;--green:#4fae7b;--amber:#d0a54e;--red:#d27466;font-family:Inter,-apple-system,BlinkMacSystemFont,sans-serif;font-feature-settings:'tnum';font-size:14px;line-height:1.5;color:var(--ink);background:var(--paper);-webkit-font-smoothing:antialiased} .ds-verdict{padding:8px 0} .ds-lede{margin:0;font-size:22px;font-weight:500;line-height:1.3;letter-spacing:-0.018em;text-wrap:balance;max-width:30ch} .ds-q{color:var(--muted)} .ds-meta{margin:8px 0 0;font-size:12px;color:var(--muted);display:flex;flex-wrap:wrap;gap:4px 14px} .ds-link{background:none;border:0;padding:0;font:inherit;color:var(--muted);cursor:pointer;text-decoration:underline;text-underline-offset:3px;text-decoration-color:var(--line)} .ds-link:hover{color:var(--ink);text-decoration-color:var(--muted)} .ds-link:focus-visible{outline:1px solid var(--muted);outline-offset:3px;border-radius:2px} .ds-link:active{opacity:.6}"
+    },
+    {
+      "name": "Status Dots",
+      "kind": "chip",
+      "refersTo": "status-dot",
+      "description": "The six signal states; the only content glyph.",
+      "html": "<div class=\"ds-dots\"><span><i class=\"ds-dot ds-ok\"></i>nominal</span><span><i class=\"ds-dot ds-warn\"></i>warning</span><span><i class=\"ds-dot ds-crit\"></i>critical</span><span><i class=\"ds-dot ds-info\"></i>info</span><span><i class=\"ds-dot ds-pending\"></i>checking</span><span><i class=\"ds-dot ds-nodata\"></i>no signal</span></div>",
+      "css": ":host{--paper:#131311;--ink:#e9e7e0;--muted:#8e8d86;--line:#262622;--green:#4fae7b;--amber:#d0a54e;--red:#d27466;font-family:Inter,-apple-system,BlinkMacSystemFont,sans-serif;font-feature-settings:'tnum';font-size:14px;line-height:1.5;color:var(--ink);background:var(--paper);-webkit-font-smoothing:antialiased} .ds-dots{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:12px;color:var(--muted)} .ds-dots span{display:inline-flex;align-items:baseline;gap:7px} .ds-dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--muted);transform:translateY(-1px);box-sizing:border-box} .ds-ok{background:var(--green)} .ds-warn{background:var(--amber)} .ds-crit{background:var(--red)} .ds-info{background:transparent;box-shadow:inset 0 0 0 1.5px var(--muted)} .ds-pending{background:transparent;box-shadow:inset 0 0 0 1.5px var(--muted);opacity:.6} .ds-nodata{background:transparent;border:1.5px dashed var(--muted)}"
+    },
+    {
+      "name": "Section Heading",
+      "kind": "custom",
+      "refersTo": "section-heading",
+      "description": "Two-ended lowercase label with a quiet qualifier.",
+      "html": "<h2 class=\"ds-h2\"><span>still open</span><span class=\"ds-h2q\">outside normal band</span></h2>",
+      "css": ":host{--paper:#131311;--ink:#e9e7e0;--muted:#8e8d86;--line:#262622;--green:#4fae7b;--amber:#d0a54e;--red:#d27466;font-family:Inter,-apple-system,BlinkMacSystemFont,sans-serif;font-feature-settings:'tnum';font-size:14px;line-height:1.5;color:var(--ink);background:var(--paper);-webkit-font-smoothing:antialiased} .ds-h2{display:flex;justify-content:space-between;align-items:baseline;gap:12px;font-size:12px;font-weight:500;color:var(--muted);margin:0 0 2px} .ds-h2q{font-weight:400}"
+    },
+    {
+      "name": "Signal Row",
+      "kind": "card",
+      "refersTo": "signal-row",
+      "description": "Dot, what happened over band and source, value over was; the core evidence row.",
+      "html": "<a class=\"ds-r\" href=\"#\"><i class=\"ds-dot ds-warn\"></i><span class=\"ds-t\"><span class=\"ds-tt\">us 10y yield up 14bp today</span><span class=\"ds-ts\">band ±10bp · cnbc</span></span><span class=\"ds-v\"><span class=\"ds-vv ds-warnc\">+14bp</span><span class=\"ds-vs\">was 4.21%</span></span></a><div class=\"ds-r\"><i class=\"ds-dot ds-ok\"></i><span class=\"ds-t\"><span class=\"ds-tt\">vix back inside its band</span><span class=\"ds-ts\">band 12–25 · yahoo</span></span><span class=\"ds-v\"><span class=\"ds-vv ds-okc\">18.4</span><span class=\"ds-vs\">was 26.1</span></span></div>",
+      "css": ":host{--paper:#131311;--ink:#e9e7e0;--muted:#8e8d86;--line:#262622;--green:#4fae7b;--amber:#d0a54e;--red:#d27466;font-family:Inter,-apple-system,BlinkMacSystemFont,sans-serif;font-feature-settings:'tnum';font-size:14px;line-height:1.5;color:var(--ink);background:var(--paper);-webkit-font-smoothing:antialiased} .ds-r{display:grid;grid-template-columns:7px minmax(0,1fr) auto;gap:12px;align-items:baseline;padding:10px 0;border-bottom:1px solid var(--line);color:inherit;text-decoration:none} a.ds-r:hover .ds-tt{text-decoration:underline;text-underline-offset:3px;text-decoration-color:var(--muted)} a.ds-r:active{opacity:.6} a.ds-r:focus-visible{outline:1px solid var(--muted);outline-offset:3px;border-radius:2px} .ds-dot{display:inline-block;width:7px;height:7px;border-radius:50%;transform:translateY(-1px)} .ds-warn{background:var(--amber)} .ds-ok{background:var(--green)} .ds-t{min-width:0} .ds-tt{display:block} .ds-ts,.ds-vs{display:block;font-size:12px;color:var(--muted);margin-top:1px} .ds-vs{font-size:11.5px} .ds-v{text-align:right;white-space:nowrap} .ds-vv{font-variant-numeric:tabular-nums} .ds-warnc{color:var(--amber)} .ds-okc{color:var(--green)}"
+    },
+    {
+      "name": "Steady Grid",
+      "kind": "card",
+      "refersTo": "steady-cell",
+      "description": "Every in-band reading, two per row, hairline-separated.",
+      "html": "<div class=\"ds-grid\"><a class=\"ds-cell\" href=\"#\"><span class=\"ds-k\">s&amp;p 500</span><span class=\"ds-n\">6,012</span></a><div class=\"ds-cell\"><span class=\"ds-k\">co₂</span><span class=\"ds-n\">427 ppm</span></div><div class=\"ds-cell\"><span class=\"ds-k\">oat 10y</span><span class=\"ds-n\">3.18%</span></div><div class=\"ds-cell ds-lost\"><span class=\"ds-k\">kp index</span><span class=\"ds-n\">no data</span></div></div>",
+      "css": ":host{--paper:#131311;--ink:#e9e7e0;--muted:#8e8d86;--line:#262622;--green:#4fae7b;--amber:#d0a54e;--red:#d27466;font-family:Inter,-apple-system,BlinkMacSystemFont,sans-serif;font-feature-settings:'tnum';font-size:14px;line-height:1.5;color:var(--ink);background:var(--paper);-webkit-font-smoothing:antialiased} .ds-grid{display:grid;grid-template-columns:1fr 1fr;column-gap:24px} .ds-cell{display:flex;justify-content:space-between;gap:10px;align-items:baseline;padding:6px 0;border-bottom:1px solid var(--line);font-size:13px;color:inherit;text-decoration:none;min-width:0} .ds-k{color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis} .ds-n{white-space:nowrap;font-variant-numeric:tabular-nums} .ds-lost .ds-n{color:var(--muted)} a.ds-cell:hover .ds-k{color:var(--ink)} a.ds-cell:focus-visible{outline:1px solid var(--muted);outline-offset:3px;border-radius:2px} a.ds-cell:active{opacity:.6}"
+    },
+    {
+      "name": "Text Button and Filters",
+      "kind": "button",
+      "refersTo": "text-button",
+      "description": "Bare lowercase text controls; pressed filter underlined.",
+      "html": "<div class=\"ds-tb\"><button class=\"ds-btn\" type=\"button\">refresh</button><button class=\"ds-btn\" type=\"button\" aria-pressed=\"true\">all</button><button class=\"ds-btn\" type=\"button\" aria-pressed=\"false\">markets</button><button class=\"ds-btn\" type=\"button\">show all 23</button></div>",
+      "css": ":host{--paper:#131311;--ink:#e9e7e0;--muted:#8e8d86;--line:#262622;--green:#4fae7b;--amber:#d0a54e;--red:#d27466;font-family:Inter,-apple-system,BlinkMacSystemFont,sans-serif;font-feature-settings:'tnum';font-size:14px;line-height:1.5;color:var(--ink);background:var(--paper);-webkit-font-smoothing:antialiased} .ds-tb{display:flex;gap:2px 12px;flex-wrap:wrap} .ds-btn{background:none;border:0;padding:10px 0;font:inherit;font-size:12px;color:var(--muted);cursor:pointer} .ds-btn:hover{color:var(--ink)} .ds-btn:active{opacity:.6} .ds-btn:focus-visible{outline:1px solid var(--muted);outline-offset:3px;border-radius:2px} .ds-btn[aria-pressed=\"true\"]{color:var(--ink);text-decoration:underline;text-underline-offset:4px;text-decoration-color:var(--muted)}"
+    },
+    {
+      "name": "Theme Toggle",
+      "kind": "button",
+      "refersTo": "theme-toggle",
+      "description": "Hairline circle holding a line-drawn sun or moon.",
+      "html": "<button class=\"ds-tog\" type=\"button\" aria-label=\"Switch to light mode\"><svg viewBox=\"0 0 16 16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\"><circle cx=\"8\" cy=\"8\" r=\"3.2\"/><path d=\"M8 1.5v1.8M8 12.7v1.8M1.5 8h1.8M12.7 8h1.8M3.4 3.4l1.3 1.3M11.3 11.3l1.3 1.3M12.6 3.4l-1.3 1.3M4.7 11.3l-1.3 1.3\"/></svg></button>",
+      "css": ":host{--paper:#131311;--ink:#e9e7e0;--muted:#8e8d86;--line:#262622;--green:#4fae7b;--amber:#d0a54e;--red:#d27466;font-family:Inter,-apple-system,BlinkMacSystemFont,sans-serif;font-feature-settings:'tnum';font-size:14px;line-height:1.5;color:var(--ink);background:var(--paper);-webkit-font-smoothing:antialiased} .ds-tog{display:grid;place-items:center;width:28px;height:28px;border-radius:50%;background:none;border:1px solid var(--line);color:var(--muted);cursor:pointer;padding:0} .ds-tog svg{width:15px;height:15px} .ds-tog:hover{color:var(--ink);border-color:var(--muted)} .ds-tog:active{opacity:.6} .ds-tog:focus-visible{outline:1px solid var(--muted);outline-offset:3px}"
+    },
+    {
+      "name": "Reading Row",
+      "kind": "card",
+      "refersTo": "source-chip",
+      "description": "Headline over a sub-line led by an outlined publisher chip.",
+      "html": "<a class=\"ds-row\" href=\"#\"><span class=\"ds-w\"><span class=\"ds-qq\"><span class=\"ds-new\"></span>ecb holds rates, signals patience</span><span class=\"ds-sub\"><span class=\"ds-src\">LE MONDE</span>2h ago</span></span></a>",
+      "css": ":host{--paper:#131311;--ink:#e9e7e0;--muted:#8e8d86;--line:#262622;--green:#4fae7b;--amber:#d0a54e;--red:#d27466;font-family:Inter,-apple-system,BlinkMacSystemFont,sans-serif;font-feature-settings:'tnum';font-size:14px;line-height:1.5;color:var(--ink);background:var(--paper);-webkit-font-smoothing:antialiased} .ds-row{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:10px 0;border-bottom:1px solid var(--line);text-decoration:none;color:inherit} .ds-w{flex:1;min-width:0} .ds-row:hover .ds-qq{text-decoration:underline;text-underline-offset:3px} .ds-row:visited .ds-qq{color:var(--muted)} .ds-row:active{opacity:.6} .ds-row:focus-visible{outline:1px solid var(--muted);outline-offset:3px;border-radius:2px} .ds-qq{display:block} .ds-new{display:inline-block;width:5px;height:5px;border-radius:50%;background:var(--ink);vertical-align:2px;margin-right:7px} .ds-sub{display:block;font-size:12px;color:var(--muted);margin-top:1px} .ds-src{display:inline-block;font-size:10px;font-weight:500;letter-spacing:.06em;border:1px solid var(--line);border-radius:4px;padding:1px 5px;margin-right:6px;color:var(--muted)}"
+    },
+    {
+      "name": "Source Ledger",
+      "kind": "custom",
+      "refersTo": "text-button",
+      "description": "Footer list of every source and its reporting state.",
+      "html": "<footer class=\"ds-foot\"><span>9 of 12 sources reporting: usgs · <span class=\"ds-stale\">cnbc</span> · <span class=\"ds-pend\">ioda</span> · <span class=\"ds-lostsrc\">gdacs</span></span><span>bands are judgement calls, set in config.js</span></footer>",
+      "css": ":host{--paper:#131311;--ink:#e9e7e0;--muted:#8e8d86;--line:#262622;--green:#4fae7b;--amber:#d0a54e;--red:#d27466;font-family:Inter,-apple-system,BlinkMacSystemFont,sans-serif;font-feature-settings:'tnum';font-size:14px;line-height:1.5;color:var(--ink);background:var(--paper);-webkit-font-smoothing:antialiased} .ds-foot{padding-top:12px;border-top:1px solid var(--line);display:flex;flex-direction:column;gap:4px;font-size:12px;color:var(--muted)} .ds-lostsrc{text-decoration:line-through;text-decoration-color:var(--red)} .ds-stale{text-decoration:underline dotted;text-decoration-color:var(--amber);text-underline-offset:3px} .ds-pend{opacity:.55}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Diff Since Your Last Look",
+    "overview": "hq is a status page for the planet, and its visual system exists to make one reading fast: what broke, recovered or appeared since the owner last looked. The page is a sentence first and a table second. A single 22px line states the verdict; everything below it is evidence in quiet rows, ranked by how much it matters, and anything inside its normal band collapses into a compact grid that asks for no attention.\n\nThe material is warm, dark paper with warm off-white ink, hairline rules instead of boxes, and one typeface at two weights. Nothing is filled, nothing is lifted, and nothing is coloured unless the colour is a state. Amber, red and green are reserved for warning, critical and recovered; when the world is nominal, the page is almost monochrome, and that silence is itself the reading. The voice is lowercase, terse and factual throughout.\n\nThe system rejects the category default of a dashboard grid of equal-weight tiles, cards with fills, decorative iconography, and chart chrome. It also refuses to paper over lost signal: a source that stops answering is drawn as a hollow, dashed state, never as a plausible number.",
+    "keyCharacteristics": [
+      "One 620px column, phone-first, dark by default with a light theme.",
+      "Inter 400/500 only, tabular figures everywhere.",
+      "Hairline separators (1px `line`) are the only structure; no cards, no fills, no shadows.",
+      "State colour appears only on status dots, out-of-band values and service words.",
+      "Lowercase interface copy; proper names keep their case."
+    ],
+    "rules": [
+      {
+        "name": "The Colour Means State Rule",
+        "body": "Green, amber and red are never decoration, emphasis or brand; if a coloured pixel is on screen, a signal is in that state. Audit test: remove every state, and the page must be monochrome.",
+        "section": "colors"
+      },
+      {
+        "name": "The Silence Is Nominal Rule",
+        "body": "In-band readings render in ink and quiet ink only; a nominal page is calm by construction, not by restraint applied per element.",
+        "section": "colors"
+      },
+      {
+        "name": "The Two Weights Rule",
+        "body": "500 marks what to read first (lede, brand, headings); 400 carries everything else. No other weights, no italics.",
+        "section": "typography"
+      },
+      {
+        "name": "The Figures Align Rule",
+        "body": "Every number is tabular; values right-align in their own column so was→now can be compared by eye.",
+        "section": "typography"
+      },
+      {
+        "name": "The No Lift Rule",
+        "body": "Nothing floats above the paper: no cards, no raised panels, no overlays. Grouping comes from a heading and a hairline beneath each row.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** let the lede sentence carry the verdict at 22px/500 (21px on phone) and keep the time anchor in quiet ink.",
+      "**Do** separate rows with a single 1px hairline (#262622 dark, #e7e5de light) and nothing else.",
+      "**Do** show every alert's value, normal band and source in the row, with the breaching quantity in its state colour.",
+      "**Do** draw lost signal as a dashed hollow dot, a quiet value, or a red strike-through in the source ledger.",
+      "**Do** keep interface copy lowercase and terse; let publisher and instrument names keep their own case.",
+      "**Do** use tabular figures and right-aligned values for anything that can be compared."
+    ],
+    "donts": [
+      "**Don't** use green, amber or red for anything that is not a signal state.",
+      "**Don't** add cards, filled panels, shadows or background tints to group content.",
+      "**Don't** introduce a third weight, a second family, or swap Inter for another face.",
+      "**Don't** add icons to rows or headings; the status dot is the only content glyph, and the sun/moon line drawings live only in the theme toggle.",
+      "**Don't** give in-band readings their own rows or emphasis; they belong in the steady grid.",
+      "**Don't** add motion beyond the single value-settle tick."
+    ]
+  }
+}

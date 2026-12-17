@@ -1,7 +1,7 @@
 // hq service worker: offline app shell, always-fresh data.
 // Same-origin (shell) → cache-first, refreshed in background.
 // Cross-origin (Yahoo/Polymarket/BBC/HN) → network only, never cached.
-const VERSION = 'hq-v3';
+const VERSION = 'hq-v4';
 const SHELL = [
   './',
   './index.html',
@@ -11,10 +11,12 @@ const SHELL = [
   './js/config.js',
   './js/proxy.js',
   './js/theme.js',
+  './js/observe.js',
+  './js/render.js',
   './js/markets.js',
-  './js/chart.js',
-  './js/regime.js',
-  './js/predictions.js',
+  './js/planet.js',
+  './js/internet.js',
+  './js/expectations.js',
   './js/news.js',
 ];
 

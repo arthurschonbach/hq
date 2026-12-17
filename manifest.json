@@ -1,7 +1,7 @@
 {
   "name": "hq",
   "short_name": "hq",
-  "description": "markets, predictions, reading",
+  "description": "world observability: what changed since your last look",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
